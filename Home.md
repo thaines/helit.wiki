@@ -20,6 +20,8 @@ Module list:
 
 [[gmm]]
 
+[[hg]]
+
 [[kde_inc]]
 
 [[lda_gibbs]]
