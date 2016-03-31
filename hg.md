@@ -34,7 +34,7 @@ Returns the homography for offsetting an input by a given amount - offset must b
 Applies the given rotation, anticlockwise around the origin, in radians.
 
 `scale(amount)`
-Scales everythinng to be the given amount times bigger (or smaller if <1).
+Scales everything to be the given amount times bigger (or smaller if <1).
 
 `match(source, dest)`
 Calculates a 2D homography that converts from the source coordinates to the dest coordinates. both are (4,2) data matrices of 4 x,y coordinates. Returns a 3x3 matrix that when multiplied by the homogenous versions of source gets you to dest.
