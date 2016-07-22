@@ -22,6 +22,8 @@ Module list:
 
 [[gmm]]
 
+[[graph_cuts]]
+
 [[hg]]
 
 [[kde_inc]]
