@@ -24,6 +24,8 @@ Module list:
 
 [[graph_cuts]]
 
+handwriting/[[line_graph]]
+
 [[hg]]
 
 [[kde_inc]]
